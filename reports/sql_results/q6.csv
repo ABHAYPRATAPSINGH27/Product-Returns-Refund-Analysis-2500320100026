@@ -1,0 +1,16 @@
+category,product_name,refund_value,rank_in_category
+Beauty,Perfume 100ml,15912.3,1
+Beauty,Beard Trimmer,6474.6,2
+Beauty,Body Lotion,5287.35,3
+Electronics,Smart Watch,78780.3,1
+Electronics,Wireless Earbuds,47976.0,2
+Electronics,Mechanical Keyboard,46603.35,3
+Fashion,Running Shoes,90588.75,1
+Fashion,Hooded Sweatshirt,73913.1,2
+Fashion,Formal Shirt,48439.6,3
+Home & Kitchen,Air Fryer,96583.9,1
+Home & Kitchen,Mixer Grinder,69443.95,2
+Home & Kitchen,Table Lamp,20494.35,3
+Sports,Dumbbell Set 10kg,42571.6,1
+Sports,Badminton Racket,28519.05,2
+Sports,Cricket Bat,22313.25,3

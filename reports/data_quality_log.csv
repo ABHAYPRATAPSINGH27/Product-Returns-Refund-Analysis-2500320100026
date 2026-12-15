@@ -1,0 +1,20 @@
+table,issue,rule_applied,rows_affected
+products,Inconsistent category text (case/spaces),strip + map to 5 standard category names,10
+orders,Raw row count,(information only),6060
+orders,Duplicate order_id rows,"keep first occurrence, drop the rest",60
+orders,Invalid / unparseable order_date,drop row (cannot be placed in a month),25
+orders,Negative quantity,drop row (data-entry error),15
+orders,Missing quantity,fill with product median quantity,40
+orders,Missing unit_price,fill with product list_price,20
+orders,Inconsistent region text,strip + title case,298
+orders,Clean row count,(information only),5960
+returns,Raw row count,(information only),721
+returns,Inconsistent reason text (case/spaces),strip + map to 6 standard reasons,200
+returns,Return without matching order (orphan),move to data/clean/rejected_returns.csv (reject_reason=orphan_no_matching_order),30
+returns,Missing refund_amount,recompute = return_qty x unit_price x (1 - discount%),20
+returns,Return on a cancelled order,move to data/clean/rejected_returns.csv (reject_reason=order_not_delivered),10
+returns,Return date earlier than order date,move to data/clean/rejected_returns.csv (reject_reason=return_before_order),12
+returns,Repeated / excessive returns beyond ordered quantity,move to data/clean/rejected_returns.csv (reject_reason=exceeds_ordered_quantity),30
+returns,Orders with more than one valid (partial) return,kept - allowed while total returned qty <= ordered qty,10
+returns,Clean row count,(information only),639
+returns,Rejected row count,(information only),82

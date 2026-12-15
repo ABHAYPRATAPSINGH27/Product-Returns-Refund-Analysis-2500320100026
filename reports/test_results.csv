@@ -1,0 +1,11 @@
+test_id,check,actual,status
+TC01,tc01: 0 duplicate order_id,0 duplicates,PASS
+TC02,tc02: 0 nulls in key columns,0 nulls,PASS
+TC03,"tc03: no negative/zero qty or price, discount 0-100",0 bad rows,PASS
+TC04,tc04: raw orders 6060 = clean + removed,6060,PASS
+TC05,tc05: manual (csv) = SQL for 5 products,P012:28.31/28.31; P014:22.22/22.22; P001:9.45/9.45; P020:6.36/6.36; P033:12.0/12.0,PASS
+TC06,tc06: 30 orphan returns reported,30,PASS
+TC07,tc07: refund total pandas = SQL,1151347.4 vs 1151347.4,PASS
+TC08,tc08: top-5 reasons SQL = pandas,"[135, 133, 127, 119, 85]",PASS
+TC09,"tc09: no over-returns, no return before order","0 over-returned, 0 early",PASS
+TC10,tc10: KPI return rate: pandas = SQL = kpis.json,9.32 / 9.32 / 9.32,PASS

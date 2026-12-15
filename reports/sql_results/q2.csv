@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,returned_units,return_rate_pct
+P012,Hooded Sweatshirt,Fashion,219,62,28.31
+P014,Leather Wallet,Fashion,252,56,22.22
+P013,Formal Shirt,Fashion,233,44,18.88
+P011,Running Shoes,Fashion,209,39,18.66
+P015,Sunglasses,Fashion,241,35,14.52
+P040,Gym Gloves,Sports,241,35,14.52
+P007,Gaming Mouse,Electronics,225,31,13.78
+P034,Dumbbell Set 10kg,Sports,227,31,13.66
+P023,Table Lamp,Home & Kitchen,213,27,12.68
+P006,Webcam HD,Electronics,221,27,12.22

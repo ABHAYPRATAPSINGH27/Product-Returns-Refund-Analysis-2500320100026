@@ -1,0 +1,11 @@
+{
+  "orders": 5547,
+  "units_sold": 9522,
+  "returned_units": 887,
+  "return_rate_pct": 9.32,
+  "net_sales": 12047017.9,
+  "total_refund": 1151347.4,
+  "refund_pct_of_sales": 9.56,
+  "orphan_return_rows": 30,
+  "rejected_return_rows": 82
+}
