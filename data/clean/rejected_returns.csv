@@ -1,0 +1,83 @@
+return_id,order_id,return_date,return_qty,reason,refund_amount,reject_reason
+RET-00002,ORD-000824,2025-09-09 00:00:00,1,Not As Described,2124.15,exceeds_ordered_quantity
+RET-00017,ORD-001707,2025-10-25,1,Changed Mind,449.0,order_not_delivered
+RET-00032,ORD-991491,2025-06-15,1,Damaged In Transit,2579.73,orphan_no_matching_order
+RET-00042,ORD-992950,2025-06-15,2,Late Delivery,2166.65,orphan_no_matching_order
+RET-00057,ORD-000408,2025-09-10 00:00:00,1,Not As Described,2499.0,return_before_order
+RET-00058,ORD-005226,2025-01-31 00:00:00,2,Damaged In Transit,1598.0,exceeds_ordered_quantity
+RET-00067,ORD-971621,2025-06-15,1,Late Delivery,1814.17,orphan_no_matching_order
+RET-00068,ORD-907080,2025-06-15,1,Damaged In Transit,1550.9,orphan_no_matching_order
+RET-00070,ORD-001388,2025-02-11 00:00:00,1,Defective Product,2519.1,exceeds_ordered_quantity
+RET-00073,ORD-927891,2025-06-15,1,Not As Described,2729.82,orphan_no_matching_order
+RET-00076,ORD-005567,2025-02-03 00:00:00,3,Changed Mind,4557.15,exceeds_ordered_quantity
+RET-00077,ORD-970185,2025-06-15,2,Late Delivery,1241.57,orphan_no_matching_order
+RET-00078,ORD-957898,2025-06-15,2,Changed Mind,584.44,orphan_no_matching_order
+RET-00081,ORD-002508,2025-03-23 00:00:00,3,Late Delivery,759.05,exceeds_ordered_quantity
+RET-00098,ORD-000462,2025-12-24 00:00:00,2,Changed Mind,3599.1,exceeds_ordered_quantity
+RET-00109,ORD-960955,2025-06-15,1,Changed Mind,1146.22,orphan_no_matching_order
+RET-00110,ORD-908021,2025-06-15,2,Changed Mind,1360.54,orphan_no_matching_order
+RET-00116,ORD-004853,2025-07-31 00:00:00,1,Changed Mind,759.05,exceeds_ordered_quantity
+RET-00121,ORD-000755,2025-01-17 00:00:00,2,Defective Product,1099.0,exceeds_ordered_quantity
+RET-00158,ORD-003908,2025-02-28 00:00:00,1,Changed Mind,2659.05,exceeds_ordered_quantity
+RET-00182,ORD-997089,2025-06-15,2,Late Delivery,2197.25,orphan_no_matching_order
+RET-00193,ORD-004123,2025-11-25,1,Changed Mind,5999.0,order_not_delivered
+RET-00204,ORD-004829,2025-07-31 00:00:00,1,Damaged In Transit,224.1,exceeds_ordered_quantity
+RET-00209,ORD-001745,2025-05-07 00:00:00,3,Late Delivery,3297.0,exceeds_ordered_quantity
+RET-00213,ORD-003782,2025-09-21,1,Changed Mind,2374.05,order_not_delivered
+RET-00218,ORD-000854,2025-02-26 00:00:00,3,Wrong Size,599.0,exceeds_ordered_quantity
+RET-00222,ORD-003569,2025-04-06 00:00:00,1,Damaged In Transit,1139.05,exceeds_ordered_quantity
+RET-00238,ORD-000605,2025-09-18 00:00:00,1,Changed Mind,449.1,return_before_order
+RET-00250,ORD-002411,2025-10-03,1,Changed Mind,799.0,order_not_delivered
+RET-00274,ORD-987009,2025-06-15,2,Damaged In Transit,1354.54,orphan_no_matching_order
+RET-00282,ORD-001594,2025-10-30 00:00:00,1,Late Delivery,999.0,exceeds_ordered_quantity
+RET-00290,ORD-000559,2025-12-29 00:00:00,3,Defective Product,3598.0,exceeds_ordered_quantity
+RET-00303,ORD-922678,2025-06-15,1,Late Delivery,234.07,orphan_no_matching_order
+RET-00326,ORD-988721,2025-06-15,2,Not As Described,1834.84,orphan_no_matching_order
+RET-00340,ORD-964228,2025-06-15,2,Defective Product,1858.89,orphan_no_matching_order
+RET-00348,ORD-000024,2025-10-31,1,Changed Mind,499.0,order_not_delivered
+RET-00349,ORD-958946,2025-06-15,2,Changed Mind,2946.83,orphan_no_matching_order
+RET-00352,ORD-000589,2025-08-31 00:00:00,1,Wrong Size,1599.0,exceeds_ordered_quantity
+RET-00361,ORD-001065,2025-03-18 00:00:00,1,Defective Product,1599.0,exceeds_ordered_quantity
+RET-00365,ORD-000260,2025-09-23 00:00:00,1,Damaged In Transit,1199.0,return_before_order
+RET-00393,ORD-003261,2025-12-16,1,Changed Mind,899.0,order_not_delivered
+RET-00403,ORD-961071,2025-06-15,2,Wrong Size,2112.3,orphan_no_matching_order
+RET-00408,ORD-927456,2025-06-15,1,Defective Product,1448.75,orphan_no_matching_order
+RET-00412,ORD-001454,2025-10-30 00:00:00,1,Changed Mind,2499.0,return_before_order
+RET-00415,ORD-990668,2025-06-15,1,Defective Product,645.97,orphan_no_matching_order
+RET-00421,ORD-982375,2025-06-15,1,Damaged In Transit,513.83,orphan_no_matching_order
+RET-00422,ORD-002327,2025-04-19 00:00:00,2,Damaged In Transit,1398.0,return_before_order
+RET-00436,ORD-952764,2025-06-15,1,Defective Product,237.12,orphan_no_matching_order
+RET-00449,ORD-967644,2025-06-15,2,Late Delivery,2737.71,orphan_no_matching_order
+RET-00450,ORD-005730,2025-11-09 00:00:00,2,Not As Described,2078.4,exceeds_ordered_quantity
+RET-00460,ORD-004739,2025-04-22 00:00:00,1,Not As Described,1499.0,return_before_order
+RET-00473,ORD-003791,2025-07-16 00:00:00,1,Wrong Size,799.0,return_before_order
+RET-00474,ORD-002955,2025-08-25,1,Changed Mind,799.0,order_not_delivered
+RET-00479,ORD-978239,2025-06-15,2,Defective Product,632.82,orphan_no_matching_order
+RET-00484,ORD-004996,2025-04-07 00:00:00,2,Not As Described,1998.0,exceeds_ordered_quantity
+RET-00503,ORD-004799,2025-03-13 00:00:00,3,Wrong Size,799.0,exceeds_ordered_quantity
+RET-00519,ORD-000871,2025-11-24 00:00:00,1,Defective Product,1299.0,exceeds_ordered_quantity
+RET-00528,ORD-005184,2025-02-13,1,Changed Mind,699.0,order_not_delivered
+RET-00536,ORD-004026,2025-11-14 00:00:00,6,Defective Product,3608.1,exceeds_ordered_quantity
+RET-00547,ORD-002141,2025-11-19 00:00:00,1,Wrong Size,799.0,exceeds_ordered_quantity
+RET-00550,ORD-938303,2025-06-15,1,Damaged In Transit,1003.87,orphan_no_matching_order
+RET-00553,ORD-004072,2025-11-20 00:00:00,2,Wrong Size,1079.1,exceeds_ordered_quantity
+RET-00556,ORD-001887,2025-06-21 00:00:00,3,Not As Described,899.1,exceeds_ordered_quantity
+RET-00570,ORD-001045,2025-12-26,1,Changed Mind,5999.0,order_not_delivered
+RET-00575,ORD-906088,2025-06-15,1,Wrong Size,1606.83,orphan_no_matching_order
+RET-00576,ORD-001809,2025-07-14 00:00:00,2,Damaged In Transit,1618.2,exceeds_ordered_quantity
+RET-00578,ORD-979026,2025-06-15,1,Changed Mind,1535.23,orphan_no_matching_order
+RET-00591,ORD-000667,2025-11-19 00:00:00,1,Changed Mind,1709.05,exceeds_ordered_quantity
+RET-00597,ORD-005088,2025-03-26 00:00:00,1,Wrong Size,1519.05,return_before_order
+RET-00620,ORD-002342,2025-04-06 00:00:00,1,Defective Product,1799.1,return_before_order
+RET-00626,ORD-000516,2025-04-06 00:00:00,1,Defective Product,934.15,return_before_order
+RET-00629,ORD-906462,2025-06-15,1,Damaged In Transit,1631.4,orphan_no_matching_order
+RET-00645,ORD-909855,2025-06-15,2,Late Delivery,1581.21,orphan_no_matching_order
+RET-00656,ORD-000567,2025-12-22 00:00:00,2,Wrong Size,1438.2,exceeds_ordered_quantity
+RET-00662,ORD-003867,2025-11-07 00:00:00,1,Changed Mind,399.0,return_before_order
+RET-00673,ORD-003467,2025-07-30 00:00:00,4,Not As Described,3798.0,exceeds_ordered_quantity
+RET-00676,ORD-907984,2025-06-15,1,Not As Described,260.45,orphan_no_matching_order
+RET-00679,ORD-985272,2025-06-15,2,Changed Mind,712.25,orphan_no_matching_order
+RET-00686,ORD-000554,2025-09-09,1,Changed Mind,799.0,order_not_delivered
+RET-00703,ORD-001099,2025-01-31 00:00:00,1,Defective Product,399.0,exceeds_ordered_quantity
+RET-00712,ORD-004253,2025-01-30 00:00:00,1,Not As Described,1499.0,return_before_order
+RET-00716,ORD-977330,2025-06-15,1,Late Delivery,428.59,orphan_no_matching_order

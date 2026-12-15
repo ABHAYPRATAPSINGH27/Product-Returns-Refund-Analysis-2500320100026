@@ -1,0 +1,41 @@
+product_id,product_name,category,list_price
+P001,Wireless Earbuds,Electronics,1999
+P002,Bluetooth Speaker,Electronics,2499
+P003,Smart Watch,Electronics,3999
+P004,Power Bank 20000mAh,Electronics,1499
+P005,USB-C Charger 65W,Electronics,1299
+P006,Webcam HD,Electronics,1799
+P007,Gaming Mouse,Electronics,999
+P008,Mechanical Keyboard,Electronics,2799
+P009,Cotton T-Shirt,Fashion,599
+P010,Slim Fit Jeans,Fashion ,1499
+P011,Running Shoes,FASHION,2499
+P012,Hooded Sweatshirt,Fashion,1299
+P013,Formal Shirt,Fashion,1199
+P014,Leather Wallet,FASHION,799
+P015,Sunglasses,Fashion,999
+P016,Laptop Backpack,Fashion,1599
+P017,Non-Stick Pan,Home & Kitchen,899
+P018,Electric Kettle,HOME & KITCHEN,1099
+P019,Mixer Grinder,Home & Kitchen,3299
+P020,Bedsheet Set,Home & Kitchen,1399
+P021,Storage Container Set,Home & Kitchen,699
+P022,Air Fryer,Home & Kitchen,5999
+P023,Table Lamp,Home & Kitchen,799
+P024,Steel Water Bottle,Home & Kitchen ,499
+P025,Face Wash,Beauty,249
+P026,Vitamin C Serum,BEAUTY,599
+P027,Sunscreen SPF 50,Beauty,449
+P028,Hair Dryer,Beauty,1299
+P029,Lipstick Set,Beauty,699
+P030,Beard Trimmer,Beauty,1199
+P031,Body Lotion,Beauty,349
+P032,Perfume 100ml,Beauty ,899
+P033,Yoga Mat,Sports,699
+P034,Dumbbell Set 10kg,Sports,1499
+P035,Cricket Bat,Sports,1899
+P036,Football,Sports ,799
+P037,Skipping Rope,SPORTS,199
+P038,Badminton Racket,Sports ,1099
+P039,Resistance Bands,Sports,449
+P040,Gym Gloves,Sports,399
